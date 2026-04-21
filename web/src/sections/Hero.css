@@ -16,11 +16,7 @@
 .hero__gradient {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(ellipse 80% 60% at 15% 25%, rgba(37, 99, 235, 0.18) 0%, transparent 70%),
-    radial-gradient(ellipse 60% 50% at 85% 75%, rgba(249, 115, 22, 0.14) 0%, transparent 70%),
-    radial-gradient(ellipse 50% 40% at 50% 10%, rgba(59, 130, 246, 0.08) 0%, transparent 60%),
-    var(--color-navy-dark);
+  background: var(--color-navy-dark);
 }
 
 .hero__grid-pattern {
@@ -54,10 +50,7 @@
   font-size: clamp(3rem, 8vw, 6rem);
   font-weight: 700;
   line-height: 1.1;
-  background: linear-gradient(135deg, #f0f4ff 0%, #93c5fd 30%, #60a5fa 50%, #fdba74 80%, var(--color-orange-light) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--color-white);
   margin-bottom: 0.5rem;
 }
 
@@ -94,18 +87,16 @@
 }
 
 .hero__btn--primary {
-  background: linear-gradient(135deg, var(--color-blue), #4f46e5 50%, var(--color-orange));
-  background-size: 200% auto;
+  background: var(--color-blue);
   color: var(--color-white);
-  box-shadow: 0 4px 24px rgba(37, 99, 235, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
-  backdrop-filter: blur(4px);
-  transition: all var(--transition-base), background-position 0.6s ease;
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+  transition: all var(--transition-base);
 }
 
 .hero__btn--primary:hover {
-  background-position: right center;
+  background: var(--color-blue-light);
   transform: translateY(-2px);
-  box-shadow: 0 8px 36px rgba(249, 115, 22, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.35);
 }
 
 .hero__btn--outline {
@@ -132,7 +123,7 @@
 .hero__scroll-line {
   width: 2px;
   height: 40px;
-  background: linear-gradient(to bottom, var(--color-orange), transparent);
+  background: var(--color-orange);
   animation: scrollPulse 2s ease-in-out infinite;
 }
 

@@ -61,9 +61,9 @@
 }
 
 .contact__social-link:hover {
-  background: linear-gradient(135deg, var(--color-blue), var(--color-orange));
+  background: var(--color-blue);
   color: var(--color-white);
-  border-color: transparent;
+  border-color: var(--color-blue);
   transform: translateY(-2px);
 }
 
@@ -106,21 +106,19 @@
 
 .contact__submit {
   padding: 0.9rem 2.5rem;
-  background: linear-gradient(135deg, var(--color-blue), #4f46e5 50%, var(--color-orange));
-  background-size: 200% auto;
+  background: var(--color-blue);
   border-radius: 10px;
   color: var(--color-white);
   font-size: 1rem;
   font-weight: 600;
-  transition: all var(--transition-fast), background-position 0.6s ease;
+  transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
   align-self: flex-start;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
 }
 
 .contact__submit:hover:not(:disabled) {
+  background: var(--color-blue-light);
   transform: translateY(-2px);
-  background-position: right center;
-  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.35);
 }
 
 .contact__submit:disabled {

@@ -28,9 +28,9 @@
 }
 
 .portfolio__filter--active {
-  background: linear-gradient(135deg, var(--color-blue), var(--color-orange));
+  background: var(--color-blue);
   color: var(--color-white);
-  border-color: transparent;
+  border-color: var(--color-blue);
 }
 
 .portfolio__masonry {
@@ -66,7 +66,7 @@
 .portfolio__card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, rgba(6, 14, 30, 0.92) 0%, rgba(6, 14, 30, 0.3) 50%, transparent 100%);
+  background: rgba(6, 14, 30, 0.85);
   backdrop-filter: blur(2px);
   -webkit-backdrop-filter: blur(2px);
   opacity: 0;

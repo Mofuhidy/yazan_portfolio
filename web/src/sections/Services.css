@@ -1,5 +1,5 @@
 .services {
-  background: linear-gradient(180deg, var(--color-navy) 0%, var(--color-navy-dark) 100%);
+  background: var(--color-navy-dark);
 }
 
 .services__grid {
@@ -29,7 +29,7 @@
   width: 3.5rem;
   height: 3.5rem;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--color-blue), var(--color-orange));
+  background: var(--color-blue);
   display: flex;
   align-items: center;
   justify-content: center;

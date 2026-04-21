@@ -7,6 +7,19 @@ import { client, urlFor } from '../sanityClient'
 import useScrollAnimation from '../lib/useScrollAnimation'
 import './Portfolio.css'
 
+const CATEGORY_LABELS = {
+  'brand-identity': { en: 'Brand Identity', ar: 'هوية بصرية' },
+  'logo-design': { en: 'Logo Design', ar: 'تصميم شعارات' },
+  'print-design': { en: 'Print Design', ar: 'تصميم مطبوعات' },
+  'social-media': { en: 'Social Media', ar: 'وسائل التواصل' },
+  'packaging': { en: 'Packaging', ar: 'تصميم تغليف' },
+  'illustration': { en: 'Illustration', ar: 'رسم توضيحي' },
+  'ui-ux-design': { en: 'UI/UX Design', ar: 'تصميم واجهات' },
+  'typography': { en: 'Typography', ar: 'فن الخط والطباعة' },
+  'motion-graphics': { en: 'Motion Graphics', ar: 'رسوم متحركة' },
+  'photography': { en: 'Photography', ar: 'تصوير فوتوغرافي' },
+}
+
 export default function Portfolio() {
   const { t, i18n } = useTranslation()
   const { ref, animationProps } = useScrollAnimation()
@@ -24,16 +37,19 @@ export default function Portfolio() {
   }, [])
 
   const categories = useMemo(() => {
-    const cats = [...new Set(projects.map((p) => (lang === 'ar' ? p.categoryAr : p.category)))]
+    const cats = [...new Set(projects.map((p) => p.category))]
     return ['all', ...cats]
-  }, [projects, lang])
+  }, [projects])
 
   const filtered = useMemo(() => {
     if (activeFilter === 'all') return projects
-    return projects.filter(
-      (p) => (lang === 'ar' ? p.categoryAr : p.category) === activeFilter
-    )
-  }, [projects, activeFilter, lang])
+    return projects.filter((p) => p.category === activeFilter)
+  }, [projects, activeFilter])
+
+  const catLabel = (value) => {
+    if (value === 'all') return t('portfolio.filterAll')
+    return CATEGORY_LABELS[value]?.[lang] || value
+  }
 
   const slides = useMemo(
     () =>
@@ -63,7 +79,7 @@ export default function Portfolio() {
               className={`portfolio__filter ${activeFilter === cat ? 'portfolio__filter--active' : ''}`}
               onClick={() => setActiveFilter(cat)}
             >
-              {cat === 'all' ? t('portfolio.filterAll') : cat}
+              {catLabel(cat)}
             </button>
           ))}
         </motion.div>
@@ -99,7 +115,7 @@ export default function Portfolio() {
                 )}
                 <div className="portfolio__card-overlay">
                   <span className="portfolio__card-category">
-                    {project[lang === 'ar' ? 'categoryAr' : 'category']}
+                    {catLabel(project.category)}
                   </span>
                   <h3 className="portfolio__card-title">
                     {project[lang === 'ar' ? 'titleAr' : 'title']}

@@ -32,10 +32,7 @@
 }
 
 .navbar__logo-text {
-  background: linear-gradient(135deg, var(--color-blue-light), var(--color-orange));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--color-blue-light);
 }
 
 .navbar__logo-dot {
@@ -99,20 +96,18 @@
 
 .navbar__cta {
   padding: 0.5rem 1.5rem;
-  background: linear-gradient(135deg, var(--color-blue), var(--color-orange));
-  background-size: 200% auto;
+  background: var(--color-blue);
   border-radius: 8px;
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--color-white);
-  transition: transform var(--transition-fast), background-position 0.6s ease, box-shadow var(--transition-fast);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+  transition: transform var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .navbar__cta:hover {
   transform: translateY(-1px);
-  background-position: right center;
-  box-shadow: 0 4px 16px rgba(249, 115, 22, 0.35);
+  background: var(--color-blue-light);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
 }
 
 .navbar__hamburger {
