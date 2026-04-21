@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "greeting": "Hello, I'm",
+    "role": "Graphic Designer",
+    "tagline": "Crafting spaces that inspire — blending aesthetics with function to create environments that feel as extraordinary as they look.",
+    "cta": "View My Work"
+  },
+  "nav": {
+    "about": "About",
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Turning visions into reality",
+    "statsYears": "Years Experience",
+    "statsProjects": "Projects Completed",
+    "statsClients": "Happy Clients"
+  },
+  "portfolio": {
+    "title": "My Work",
+    "subtitle": "A selection of projects that define my creative journey",
+    "filterAll": "All",
+    "viewProject": "View Project"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What I can do for you"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's create something beautiful together",
+    "formName": "Your Name",
+    "formEmail": "Your Email",
+    "formMessage": "Your Message",
+    "formSend": "Send Message",
+    "formSending": "Sending...",
+    "formSuccess": "Message sent successfully!",
+    "formError": "Something went wrong. Please try again."
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "language": "العربية"
+}

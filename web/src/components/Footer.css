@@ -1,0 +1,15 @@
+.footer {
+  padding: 2rem 0;
+  border-top: 1px solid var(--color-gray-800);
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer__text {
+  font-size: 0.875rem;
+  color: var(--color-gray-500);
+}

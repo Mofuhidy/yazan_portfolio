@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "greeting": "مرحباً، أنا",
+    "role": "مصمم جرافيكي",
+    "tagline": "أصنع مساحات ملهمة — أمزج بين الجمال والوظيفة لأبتكر بيئات تبدو رائعة بقدر ما تشعر به.",
+    "cta": "شاهد أعمالي"
+  },
+  "nav": {
+    "about": "عني",
+    "portfolio": "أعمالي",
+    "services": "خدماتي",
+    "contact": "تواصل"
+  },
+  "about": {
+    "title": "عني",
+    "subtitle": "نحوّل الرؤى إلى واقع",
+    "statsYears": "سنوات خبرة",
+    "statsProjects": "مشروع مكتمل",
+    "statsClients": "عميل سعيد"
+  },
+  "portfolio": {
+    "title": "أعمالي",
+    "subtitle": "مختصر من المشاريع التي تعرّف رحلتي الإبداعية",
+    "filterAll": "الكل",
+    "viewProject": "عرض المشروع"
+  },
+  "services": {
+    "title": "خدماتي",
+    "subtitle": "ما يمكنني تقديمه لك"
+  },
+  "contact": {
+    "title": "تواصل معي",
+    "subtitle": "لنصنع معاً شيئاً جميلاً",
+    "formName": "اسمك",
+    "formEmail": "بريدك الإلكتروني",
+    "formMessage": "رسالتك",
+    "formSend": "أرسل رسالة",
+    "formSending": "جارٍ الإرسال...",
+    "formSuccess": "تم إرسال الرسالة بنجاح!",
+    "formError": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+  },
+  "footer": {
+    "rights": "جميع الحقوق محفوظة."
+  },
+  "language": "English"
+}
