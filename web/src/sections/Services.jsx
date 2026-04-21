@@ -38,46 +38,46 @@ export default function Services() {
   const fallback = [
     {
       title: "Brand Identity",
-      titleAr: "هوية بصرية",
+      titleAr: "بناء الهوية الشخصية",
       description:
         "Your brand deserves more than a logo — I build complete visual systems that make people stop and say 'wow, that's them'.",
-      descriptionAr: "علامتك التجارية تستحق أكثر من مجرد شعار — أبني هوية بصرية متكاملة تخلّي الناس يقولوا 'هذا هم'.",
+      descriptionAr: "مشروعك يستاهل أكثر من مجرد لوغو — أصمم لك هوية بصرية كاملة تخلي الكل يقول 'هذا هو الشغل الصح'.",
       icon: "MdDesignServices",
     },
     {
       title: "Print Design",
-      titleAr: "تصميم مطبوعات",
+      titleAr: "تصميم المطبوعات",
       description: "In a digital world, print still commands attention. I design brochures, posters, and packaging that people actually keep.",
-      descriptionAr: "في عالم رقمي، المطبوعات لا تزال تشدّ الأنظار. أصمّم كتيبات ومنشورات وتغليفاً يستحق الاحتفاظ به.",
+      descriptionAr: "في عصر الشاشات، المطبوعات لسا لها هيبة. أصمم لك بروشورات وتغليف يفتح النفس ويستحق الحفظ.",
       icon: "MdArchitecture",
     },
     {
       title: "Social Media Design",
-      titleAr: "تصميم وسائل التواصل",
+      titleAr: "تصميم السوشيال ميديا",
       description: "The feed is crowded — I make your content the reason people stop scrolling and start paying attention.",
-      descriptionAr: "الفيد مكتظ — أجعل محتواك السبب اللي يخلّي الناس يوقفوا التمرير ويبدأوا يهتموا.",
+      descriptionAr: "الساحة مليانة — أنا أجعل محتواك هو السبب اللي يخلي الناس يوقفوا تمرير ويبدون يهتمون بكل كلمة.",
       icon: "MdOutlineBedroomParent",
     },
     {
       title: "Illustration",
-      titleAr: "رسم توضيحي",
+      titleAr: "رسم يدوي وتوضيحي",
       description:
         "Stock images are forgettable. Custom illustrations are yours forever — I draw visuals that tell your brand's story in a way no photo ever could.",
-      descriptionAr: "الصور العادية تُنسى. الرسوم المخصصة تبقى معك للأبد — أرسم بصريات تحكي قصة علامتك بطريقة لا تقدر عليها أي صورة.",
+      descriptionAr: "الصور الجاهزة تُنسى. الرسوم المخصصة لك للأبد — أرسم لك بصريات تحكي قصة مشروعك بطريقة ما تقدر أي صورة توصفها.",
       icon: "MdRestaurant",
     },
     {
       title: "UI/UX Design",
-      titleAr: "تصميم واجهات المستخدم",
+      titleAr: "تصميم تجربة المستخدم",
       description: "Good design is invisible. Great design is unforgettable. I craft digital experiences users love from the very first click.",
-      descriptionAr: "التصميم الجيد لا يُلاحظ. التصميم الرائع لا يُنسى. أصنع تجارب رقمية يحبها المستخدم من أول نقرة.",
+      descriptionAr: "التصميم العادي ما يلفت، بس التصميم الرهيب ما يُنسى. أصمم لك تجارب رقمية يحبها المستخدم من أول ضغطة.",
       icon: "MdOutlineLightMode",
     },
     {
       title: "Typography",
-      titleAr: "فن الخط والطباعة",
+      titleAr: "فن الخط والتايبوغرافي",
       description: "Fonts speak before words do. I create custom lettering and type systems that give your brand a voice before it even says a word.",
-      descriptionAr: "الخطوط تتكلم قبل الكلمات. أصمّم أنظمة طباعية مخصصة تعطي علامتك صوتاً حتى قبل أن تنطق بكلمة.",
+      descriptionAr: "الخطوط تتكلم قبل الكلمات. أصمم لك حروف وأنظمة كتابة تعطي هوية لمشروعك قبل ما ينطق بكلمة.",
       icon: "MdPalette",
     },
   ];
