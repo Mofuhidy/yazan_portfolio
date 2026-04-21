@@ -1,9 +1,9 @@
 {
   "hero": {
-    "greeting": "Hello, I'm",
+    "greeting": "Hey there, I'm",
     "role": "Graphic Designer",
-    "tagline": "Crafting bold visual identities — blending creativity with strategy to create designs that leave a lasting impression.",
-    "cta": "View My Work"
+    "tagline": "I don't just design — I tell stories through visuals. Every pixel, every curve, every color choice is intentional. Let's build something people can't stop looking at.",
+    "cta": "See What I've Built"
   },
   "nav": {
     "about": "About",
@@ -13,31 +13,31 @@
   },
   "about": {
     "title": "About Me",
-    "subtitle": "Turning visions into reality",
-    "statsYears": "Years Experience",
-    "statsProjects": "Projects Completed",
+    "subtitle": "The person behind the pixels",
+    "statsYears": "Years of Craft",
+    "statsProjects": "Projects Shipped",
     "statsClients": "Happy Clients"
   },
   "portfolio": {
     "title": "My Work",
-    "subtitle": "A selection of projects that define my creative journey",
+    "subtitle": "Real projects. Real results. Real impact.",
     "filterAll": "All",
-    "viewProject": "View Project"
+    "viewProject": "Explore Project"
   },
   "services": {
-    "title": "Services",
-    "subtitle": "What I can do for you"
+    "title": "What I Do",
+    "subtitle": "From first spark to final pixel — I've got you covered"
   },
   "contact": {
-    "title": "Get In Touch",
-    "subtitle": "Let's create something beautiful together",
+    "title": "Let's Talk",
+    "subtitle": "Got a project in mind? I'd love to hear about it.",
     "formName": "Your Name",
     "formEmail": "Your Email",
-    "formMessage": "Your Message",
-    "formSend": "Send Message",
-    "formSending": "Sending...",
-    "formSuccess": "Message sent successfully!",
-    "formError": "Something went wrong. Please try again."
+    "formMessage": "Tell me about your project...",
+    "formSend": "Send It Over",
+    "formSending": "On its way...",
+    "formSuccess": "Got it! I'll be in touch soon 🎉",
+    "formError": "Hmm, something went wrong. Want to try again?"
   },
   "footer": {
     "rights": "All rights reserved."
