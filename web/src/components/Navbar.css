@@ -10,11 +10,11 @@
 }
 
 .navbar--scrolled {
-  background: rgba(6, 14, 30, 0.85);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: rgba(4, 10, 24, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   padding: 0.75rem 0;
-  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+  border-bottom: 1px solid var(--glass-border);
 }
 
 .navbar__inner {
@@ -24,19 +24,20 @@
 }
 
 .navbar__logo {
-  font-size: 1.75rem;
-  font-weight: 700;
+  font-size: 1.5rem;
+  font-weight: 800;
   display: flex;
   align-items: baseline;
   gap: 2px;
+  letter-spacing: -0.02em;
 }
 
 .navbar__logo-text {
-  color: var(--color-blue-light);
+  color: var(--color-white);
 }
 
 .navbar__logo-dot {
-  color: var(--color-orange);
+  color: var(--color-blue-light);
   font-size: 2rem;
 }
 
@@ -46,9 +47,11 @@
 }
 
 .navbar__link {
-  font-size: 0.95rem;
+  font-size: 0.85rem;
   font-weight: 500;
-  color: var(--color-gray-300);
+  color: var(--color-gray-400);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   transition: color var(--transition-fast);
   position: relative;
 }
@@ -57,10 +60,12 @@
   content: '';
   position: absolute;
   bottom: -4px;
-  left: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 0;
   height: 2px;
-  background: var(--color-orange);
+  background: var(--color-blue);
+  border-radius: 1px;
   transition: width var(--transition-base);
 }
 
@@ -80,34 +85,37 @@
 
 .navbar__lang-btn {
   padding: 0.4rem 1rem;
-  border: 1px solid var(--color-glass-border);
-  border-radius: 6px;
-  font-size: 0.85rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 50px;
+  font-size: 0.8rem;
   font-weight: 500;
-  color: var(--color-gray-300);
-  background: var(--color-glass);
+  color: var(--color-gray-400);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
   transition: all var(--transition-fast);
 }
 
 .navbar__lang-btn:hover {
-  border-color: var(--color-orange);
-  color: var(--color-orange);
+  border-color: var(--color-blue);
+  color: var(--color-blue-light);
 }
 
 .navbar__cta {
-  padding: 0.5rem 1.5rem;
+  padding: 0.45rem 1.4rem;
   background: var(--color-blue);
-  border-radius: 8px;
-  font-size: 0.9rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--color-white);
-  transition: transform var(--transition-fast), background var(--transition-fast), box-shadow var(--transition-fast);
+  letter-spacing: 0.03em;
+  transition: all var(--transition-fast);
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.2);
 }
 
 .navbar__cta:hover {
-  transform: translateY(-1px);
   background: var(--color-blue-light);
-  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+  transform: translateY(-1px);
+  box-shadow: 0 0 28px rgba(37, 99, 235, 0.35);
 }
 
 .navbar__hamburger {
@@ -143,33 +151,36 @@
   display: none;
   flex-direction: column;
   padding: 1rem 1.5rem;
-  background: rgba(6, 14, 30, 0.95);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: rgba(4, 10, 24, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
   overflow: hidden;
 }
 
 .navbar__mobile-link {
   padding: 0.75rem 0;
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 500;
-  color: var(--color-gray-300);
-  border-bottom: 1px solid var(--color-glass-border);
+  color: var(--color-gray-400);
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid var(--glass-border);
   transition: color var(--transition-fast);
 }
 
 .navbar__mobile-link:hover {
-  color: var(--color-orange);
+  color: var(--color-blue-light);
 }
 
 .navbar__mobile-lang {
   margin-top: 1rem;
   padding: 0.6rem;
-  border: 1px solid var(--color-gray-500);
-  border-radius: 6px;
+  border: 1px solid var(--glass-border);
+  border-radius: 50px;
   text-align: center;
   font-weight: 500;
-  color: var(--color-gray-300);
+  color: var(--color-gray-400);
+  background: var(--glass-bg);
 }
 
 @media (max-width: 768px) {

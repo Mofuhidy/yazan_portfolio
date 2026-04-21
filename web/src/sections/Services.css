@@ -5,50 +5,77 @@
 .services__grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 .services__card {
-  background: var(--color-glass);
-  border: 1px solid var(--color-glass-border);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-radius: 16px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-lg);
   padding: 2rem;
   transition: all var(--transition-base);
+  position: relative;
+  overflow: hidden;
+}
+
+.services__card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--color-blue);
+  opacity: 0;
+  transition: opacity var(--transition-base);
 }
 
 .services__card:hover {
   transform: translateY(-4px);
-  border-color: rgba(37, 99, 235, 0.3);
-  background: var(--color-glass-strong);
-  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.12), 0 0 0 1px rgba(37, 99, 235, 0.15) inset;
+  border-color: var(--glass-border-hover);
+  background: var(--glass-bg-hover);
+  box-shadow: 0 0 30px rgba(37, 99, 235, 0.08);
+}
+
+.services__card:hover::before {
+  opacity: 1;
 }
 
 .services__icon {
-  width: 3.5rem;
-  height: 3.5rem;
-  border-radius: 10px;
-  background: var(--color-blue);
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius-sm);
+  background: var(--glass-bg-hover);
+  border: 1px solid var(--glass-border);
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 1.25rem;
-  font-size: 1.5rem;
+  font-size: 1.3rem;
+  color: var(--color-blue-light);
+  transition: all var(--transition-base);
+}
+
+.services__card:hover .services__icon {
+  background: var(--color-blue);
   color: var(--color-white);
+  border-color: var(--color-blue);
+  box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
 }
 
 .services__card-title {
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   font-weight: 600;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.6rem;
   color: var(--color-white);
 }
 
 .services__card-desc {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   line-height: 1.6;
-  color: var(--color-gray-400);
+  color: var(--color-gray-500);
 }
 
 @media (max-width: 1024px) {

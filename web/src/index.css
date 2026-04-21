@@ -1,13 +1,12 @@
 :root {
   --color-navy: #0B1D3A;
-  --color-navy-dark: #060E1E;
+  --color-navy-dark: #040a18;
   --color-navy-light: #162D50;
   --color-blue: #2563EB;
   --color-blue-light: #3B82F6;
-  --color-blue-glow: rgba(37, 99, 235, 0.12);
+  --color-blue-glow: rgba(37, 99, 235, 0.35);
   --color-orange: #F97316;
   --color-orange-light: #FB923C;
-  --color-orange-glow: rgba(249, 115, 22, 0.1);
   --color-white: #FFFFFF;
   --color-off-white: #F8FAFC;
   --color-gray-100: #F1F5F9;
@@ -19,14 +18,20 @@
   --color-gray-700: #334155;
   --color-gray-800: #1E293B;
   --color-gray-900: #0F172A;
-  --color-glass: rgba(255, 255, 255, 0.04);
-  --color-glass-border: rgba(255, 255, 255, 0.08);
-  --color-glass-strong: rgba(255, 255, 255, 0.07);
+
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.07);
+  --glass-bg-hover: rgba(255, 255, 255, 0.06);
+  --glass-border-hover: rgba(37, 99, 235, 0.3);
+  --glass-blur: blur(12px);
 
   --font-ar: 'Cairo', sans-serif;
   --font-en: 'Inter', sans-serif;
 
   --max-width: 1200px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
 
   --transition-fast: 0.2s ease;
   --transition-base: 0.3s ease;
@@ -93,7 +98,7 @@ input, textarea {
 }
 
 .section {
-  padding: 6rem 0;
+  padding: 7rem 0;
 }
 
 .section-title {
@@ -101,17 +106,35 @@ input, textarea {
   font-weight: 700;
   margin-bottom: 0.5rem;
   color: var(--color-white);
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 48px;
+  height: 3px;
+  background: var(--color-blue);
+  border-radius: 2px;
+}
+
+[dir="rtl"] .section-title::after {
+  left: auto;
+  right: 0;
 }
 
 .section-subtitle {
-  font-size: 1.1rem;
-  color: var(--color-gray-400);
+  font-size: 1.05rem;
+  color: var(--color-gray-500);
   margin-bottom: 3rem;
 }
 
 @media (max-width: 768px) {
   .section {
-    padding: 4rem 0;
+    padding: 4.5rem 0;
   }
   .section-title {
     font-size: 2rem;
@@ -124,7 +147,7 @@ input, textarea {
 }
 
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -132,10 +155,10 @@ input, textarea {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-gray-600);
-  border-radius: 4px;
+  background: var(--color-gray-700);
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-gray-500);
+  background: var(--color-gray-600);
 }

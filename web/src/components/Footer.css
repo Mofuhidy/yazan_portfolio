@@ -1,6 +1,6 @@
 .footer {
   padding: 2rem 0;
-  border-top: 1px solid var(--color-gray-800);
+  border-top: 1px solid var(--glass-border);
 }
 
 .footer__inner {
@@ -10,6 +10,6 @@
 }
 
 .footer__text {
-  font-size: 0.875rem;
-  color: var(--color-gray-500);
+  font-size: 0.85rem;
+  color: var(--color-gray-600);
 }
