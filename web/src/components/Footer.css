@@ -11,5 +11,5 @@
 
 .footer__text {
   font-size: 0.85rem;
-  color: var(--color-gray-600);
+  color: var(--color-text-muted);
 }

@@ -11,6 +11,18 @@ import Footer from './components/Footer'
 
 export default function App() {
   const [dir, setDir] = useState(i18n.language === 'ar' ? 'rtl' : 'ltr')
+  const [theme, setTheme] = useState(() => {
+    const stored = localStorage.getItem('theme')
+    if (stored) return stored
+    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+  })
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+    localStorage.setItem('theme', theme)
+  }, [theme])
+
+  const toggleTheme = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))
 
   useEffect(() => {
     const handleLanguageChange = (lng) => {
@@ -29,7 +41,7 @@ export default function App() {
   return (
     <I18nextProvider i18n={i18n}>
       <div dir={dir} style={{ minHeight: '100vh' }}>
-        <Navbar />
+        <Navbar theme={theme} toggleTheme={toggleTheme} />
         <main>
           <Hero />
           <About />

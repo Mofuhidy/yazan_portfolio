@@ -1,5 +1,5 @@
 .services {
-  background: var(--color-navy-dark);
+  background: var(--bg-section);
 }
 
 .services__grid {
@@ -27,7 +27,7 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: var(--color-blue);
+  background: var(--color-accent);
   opacity: 0;
   transition: opacity var(--transition-base);
 }
@@ -36,7 +36,7 @@
   transform: translateY(-4px);
   border-color: var(--glass-border-hover);
   background: var(--glass-bg-hover);
-  box-shadow: 0 0 30px rgba(37, 99, 235, 0.08);
+  box-shadow: 0 0 30px var(--color-accent-glow);
 }
 
 .services__card:hover::before {
@@ -54,28 +54,28 @@
   justify-content: center;
   margin-bottom: 1.25rem;
   font-size: 1.3rem;
-  color: var(--color-blue-light);
+  color: var(--color-accent-light);
   transition: all var(--transition-base);
 }
 
 .services__card:hover .services__icon {
-  background: var(--color-blue);
-  color: var(--color-white);
-  border-color: var(--color-blue);
-  box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 20px var(--color-accent-glow);
 }
 
 .services__card-title {
   font-size: 1.1rem;
   font-weight: 600;
   margin-bottom: 0.6rem;
-  color: var(--color-white);
+  color: var(--color-heading);
 }
 
 .services__card-desc {
   font-size: 0.88rem;
   line-height: 1.6;
-  color: var(--color-gray-500);
+  color: var(--color-text-secondary);
 }
 
 @media (max-width: 1024px) {

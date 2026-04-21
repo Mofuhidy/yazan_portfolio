@@ -1,9 +1,10 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { motion, AnimatePresence } from "framer-motion";
+import ThemeToggle from "./ThemeToggle";
 import "./Navbar.css";
 
-export default function Navbar() {
+export default function Navbar({ theme, toggleTheme }) {
   const { t, i18n } = useTranslation();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -46,6 +47,7 @@ export default function Navbar() {
         </div>
 
         <div className="navbar__actions">
+          <ThemeToggle theme={theme} toggle={toggleTheme} />
           <button onClick={toggleLang} className="navbar__lang-btn">
             {t("language")}
           </button>
