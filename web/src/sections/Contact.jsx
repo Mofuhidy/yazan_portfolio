@@ -15,6 +15,9 @@ export default function Contact() {
   const [status, setStatus] = useState('idle')
   const lang = i18n.language
 
+  const EMAIL = 'Yazanyemani.design@gmail.com'
+  const WHATSAPP = '967775664851'
+
   useEffect(() => {
     client.fetch(`*[_type == "contactInfo"][0]`).then(setContact).catch(() => {})
   }, [])
@@ -22,18 +25,26 @@ export default function Contact() {
   const handleSubmit = (e) => {
     e.preventDefault()
     setStatus('sending')
-    setTimeout(() => setStatus('success'), 1500)
+    fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(formState),
+    })
+      .then(() => setStatus('success'))
+      .catch(() => setStatus('idle'))
     setTimeout(() => setStatus('idle'), 4000)
   }
 
-  const socialLinks = contact
-    ? [
-        { icon: FaWhatsapp, url: `https://wa.me/${contact.whatsapp}`, label: 'WhatsApp' },
-        { icon: FaInstagram, url: contact.instagram, label: 'Instagram' },
-        { icon: FaBehance, url: contact.behance, label: 'Behance' },
-        { icon: FaLinkedinIn, url: contact.linkedin, label: 'LinkedIn' },
-      ].filter((l) => l.url)
-    : []
+  const whatsappUrl = contact?.whatsapp
+    ? `https://wa.me/${contact.whatsapp}`
+    : `https://wa.me/${WHATSAPP}`
+
+  const socialLinks = [
+    { icon: FaWhatsapp, url: whatsappUrl, label: 'WhatsApp' },
+    ...(contact?.instagram ? [{ icon: FaInstagram, url: contact.instagram, label: 'Instagram' }] : []),
+    ...(contact?.behance ? [{ icon: FaBehance, url: contact.behance, label: 'Behance' }] : []),
+    ...(contact?.linkedin ? [{ icon: FaLinkedinIn, url: contact.linkedin, label: 'LinkedIn' }] : []),
+  ]
 
   return (
     <section className="contact section" id="contact" ref={ref}>
@@ -47,12 +58,14 @@ export default function Contact() {
 
         <div className="contact__grid">
           <motion.div className="contact__info" {...animationProps(0.2)}>
-            {contact?.email && (
-              <div className="contact__info-item">
-                <MdEmail className="contact__info-icon" />
-                <span>{contact.email}</span>
-              </div>
-            )}
+            <div className="contact__info-item">
+              <MdEmail className="contact__info-icon" />
+              <a href={`mailto:${EMAIL}`} className="contact__info-link">{EMAIL}</a>
+            </div>
+            <div className="contact__info-item">
+              <FaWhatsapp className="contact__info-icon" />
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="contact__info-link">+967 775 664 851</a>
+            </div>
             {contact?.phone && (
               <div className="contact__info-item">
                 <MdPhone className="contact__info-icon" />
@@ -66,22 +79,20 @@ export default function Contact() {
               </div>
             )}
 
-            {socialLinks.length > 0 && (
-              <div className="contact__socials">
-                {socialLinks.map(({ icon: Icon, url, label }) => (
-                  <a
-                    key={label}
-                    href={url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="contact__social-link"
-                    aria-label={label}
-                  >
-                    <Icon />
-                  </a>
-                ))}
-              </div>
-            )}
+            <div className="contact__socials">
+              {socialLinks.map(({ icon: Icon, url, label }) => (
+                <a
+                  key={label}
+                  href={url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="contact__social-link"
+                  aria-label={label}
+                >
+                  <Icon />
+                </a>
+              ))}
+            </div>
           </motion.div>
 
           <motion.form className="contact__form" onSubmit={handleSubmit} {...animationProps(0.3)}>

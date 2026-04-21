@@ -1,11 +1,13 @@
 :root {
   --color-navy: #0B1D3A;
-  --color-navy-dark: #071225;
+  --color-navy-dark: #060E1E;
   --color-navy-light: #162D50;
   --color-blue: #2563EB;
   --color-blue-light: #3B82F6;
+  --color-blue-glow: rgba(37, 99, 235, 0.12);
   --color-orange: #F97316;
   --color-orange-light: #FB923C;
+  --color-orange-glow: rgba(249, 115, 22, 0.1);
   --color-white: #FFFFFF;
   --color-off-white: #F8FAFC;
   --color-gray-100: #F1F5F9;
@@ -17,6 +19,9 @@
   --color-gray-700: #334155;
   --color-gray-800: #1E293B;
   --color-gray-900: #0F172A;
+  --color-glass: rgba(255, 255, 255, 0.04);
+  --color-glass-border: rgba(255, 255, 255, 0.08);
+  --color-glass-strong: rgba(255, 255, 255, 0.07);
 
   --font-ar: 'Cairo', sans-serif;
   --font-en: 'Inter', sans-serif;
@@ -95,7 +100,7 @@ input, textarea {
   font-size: 2.5rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
-  background: linear-gradient(135deg, var(--color-blue-light), var(--color-orange));
+  background: linear-gradient(135deg, #60a5fa 0%, var(--color-blue-light) 40%, var(--color-orange-light) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

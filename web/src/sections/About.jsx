@@ -52,8 +52,8 @@ export default function About() {
                 </p>
               ) : (
                 <p className="about__placeholder">
-                  Graphic designer with a passion for creating spaces that tell
-                  stories and evoke emotion.
+                  Graphic designer with a passion for crafting visual identities that tell
+                  stories and leave a lasting impression.
                 </p>
               )}
             </motion.div>

@@ -16,8 +16,10 @@
 .hero__gradient {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 30% 20%, rgba(37, 99, 235, 0.15) 0%, transparent 50%),
-    radial-gradient(ellipse at 70% 80%, rgba(249, 115, 22, 0.1) 0%, transparent 50%),
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 25%, rgba(37, 99, 235, 0.18) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 85% 75%, rgba(249, 115, 22, 0.14) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 50% 10%, rgba(59, 130, 246, 0.08) 0%, transparent 60%),
     var(--color-navy-dark);
 }
 
@@ -25,11 +27,11 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
   background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
-  -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
 }
 
 .hero__content {
@@ -52,7 +54,7 @@
   font-size: clamp(3rem, 8vw, 6rem);
   font-weight: 700;
   line-height: 1.1;
-  background: linear-gradient(135deg, var(--color-white) 0%, var(--color-blue-light) 50%, var(--color-orange) 100%);
+  background: linear-gradient(135deg, #f0f4ff 0%, #93c5fd 30%, #60a5fa 50%, #fdba74 80%, var(--color-orange-light) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -92,24 +94,31 @@
 }
 
 .hero__btn--primary {
-  background: linear-gradient(135deg, var(--color-blue), var(--color-orange));
+  background: linear-gradient(135deg, var(--color-blue), #4f46e5 50%, var(--color-orange));
+  background-size: 200% auto;
   color: var(--color-white);
-  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+  box-shadow: 0 4px 24px rgba(37, 99, 235, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+  backdrop-filter: blur(4px);
+  transition: all var(--transition-base), background-position 0.6s ease;
 }
 
 .hero__btn--primary:hover {
+  background-position: right center;
   transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(249, 115, 22, 0.4);
+  box-shadow: 0 8px 36px rgba(249, 115, 22, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.1) inset;
 }
 
 .hero__btn--outline {
-  border: 1px solid var(--color-gray-500);
+  border: 1px solid var(--color-glass-border);
   color: var(--color-gray-300);
+  background: var(--color-glass);
+  backdrop-filter: blur(8px);
 }
 
 .hero__btn--outline:hover {
-  border-color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.2);
   color: var(--color-white);
+  background: var(--color-glass-strong);
   transform: translateY(-2px);
 }
 
