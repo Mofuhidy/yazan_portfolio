@@ -52,7 +52,7 @@ export default function About() {
                 </p>
               ) : (
                 <p className="about__placeholder">
-                  I'm a graphic designer who genuinely loves what I do. I believe every brand has a story worth telling beautifully — and I'm here to help you tell it. From bold identities to scroll-stopping social content, I pour real thought and care into every single project.
+                  {t("about.placeholder")}
                 </p>
               )}
             </motion.div>
